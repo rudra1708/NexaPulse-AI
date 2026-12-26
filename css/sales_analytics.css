@@ -1,0 +1,896 @@
+
+    .stApp {
+        background:
+            radial-gradient(
+                circle at 15% 10%,
+                rgba(0,190,200,0.08),
+                transparent 28%
+            ),
+            radial-gradient(
+                circle at 90% 15%,
+                rgba(30,100,255,0.07),
+                transparent 30%
+            ),
+            #080b12;
+
+        color: #f5f7fa;
+    }
+
+
+    [data-testid="stSidebar"] {
+        background: #0b1018;
+        border-right: 1px solid rgba(255,255,255,0.07);
+    }
+
+
+    .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 4px 15px 4px;
+    }
+
+
+    .sidebar-logo {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background:
+            linear-gradient(
+                135deg,
+                #12aeb5,
+                #1769d1
+            );
+
+        font-size: 22px;
+        font-weight: 800;
+        color: white;
+    }
+
+
+    .sidebar-brand-name {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        color: white;
+    }
+
+
+    .sidebar-brand-name span {
+        color: #21c7c7;
+    }
+
+
+    .sidebar-brand-subtitle {
+        font-size: 9px;
+        color: #778294;
+        letter-spacing: 1.2px;
+        margin-top: 2px;
+    }
+
+
+    .sidebar-section-title {
+        color: #667085;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        margin-bottom: 10px;
+    }
+
+
+    [data-testid="stSidebar"] .stButton > button {
+        background: transparent;
+        border: 1px solid transparent;
+
+        color: #aeb8c6;
+
+        text-align: left;
+
+        font-size: 13px;
+        font-weight: 600;
+
+        border-radius: 9px;
+
+        min-height: 40px;
+
+        margin-bottom: 3px;
+    }
+
+
+    [data-testid="stSidebar"] .stButton > button:hover {
+        background: rgba(33,199,199,0.08);
+        border-color: rgba(33,199,199,0.20);
+        color: white;
+    }
+
+    [data-testid="stHeader"] {
+        background: #07111f;
+    }
+
+    [data-testid="stSidebar"] {
+        background: #081522;
+        border-right: 1px solid #1e3348;
+    }
+
+    [data-testid="stSidebar"] * {
+        color: #dbeafe;
+    }
+
+    /* ======================================================
+       SIDEBAR
+       ====================================================== */
+
+    .sidebar-brand {
+        padding: 10px 5px 25px 5px;
+    }
+
+    .sidebar-brand-title {
+        font-size: 22px;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 3px;
+    }
+
+    .sidebar-brand-subtitle {
+        font-size: 12px;
+        color: #7dd3fc;
+    }
+
+    .sidebar-section {
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+    }
+
+.sales-kpi-card {
+
+    min-height: 145px;
+
+    padding: 18px;
+
+    background: #0d1a2d;
+
+    border: 1px solid #203451;
+
+    border-left: 3px solid #2563eb;
+
+    border-radius: 12px;
+
+    transition: 0.25s ease;
+}
+
+.sales-kpi-card:hover {
+
+    transform: translateY(-2px);
+
+    border-color: #31527b;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.25);
+}
+
+
+.sales-kpi-icon {
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+
+.sales-kpi-title {
+
+    font-size: 10px;
+
+    letter-spacing: 1.2px;
+
+    color: #7d91ad;
+
+    font-weight: 600;
+}
+
+
+.sales-kpi-value {
+
+    margin-top: 5px;
+
+    font-size: 24px;
+
+    font-weight: 750;
+
+    color: #f8fafc;
+}
+
+
+.sales-kpi-change {
+
+    margin-top: 5px;
+
+    font-size: 10px;
+
+    color: #4ade80;
+}
+
+
+/* ============================================================
+   AI SALES INSIGHT
+============================================================ */
+
+.ai-sales-card {
+
+    min-height: 425px;
+
+    padding: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #101e32,
+            #0b1728
+        );
+
+    border: 1px solid #263d5a;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+}
+
+
+.ai-sales-label {
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    font-weight: 700;
+
+    color: #60a5fa;
+}
+
+
+.ai-sales-title {
+
+    margin-top: 22px;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: #f8fafc;
+}
+
+
+.ai-sales-description {
+
+    margin-top: 10px;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    color: #8ea0b7;
+}
+
+
+.ai-factor {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #1d3049;
+
+    font-size: 11px;
+
+    color: #8da0ba;
+}
+
+
+.ai-factor b {
+
+    color: #4ade80;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   AI CONFIDENCE
+============================================================ */
+
+.ai-confidence {
+
+    margin-top: 22px;
+}
+
+
+.confidence-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+
+    font-size: 10px;
+
+    color: #8da0ba;
+}
+
+
+.confidence-header span:last-child {
+
+    color: #4ade80;
+
+    font-weight: 700;
+}
+
+
+.confidence-bar {
+
+    height: 6px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #1b2a3d;
+}
+
+
+.confidence-progress {
+
+    width: 91%;
+
+    height: 100%;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #2563eb,
+            #8b5cf6
+        );
+}
+
+
+/* ============================================================
+   EXECUTIVE SUMMARY
+============================================================ */
+
+.summary-card {
+
+    padding: 17px;
+
+    background: #0d1a2d;
+
+    border: 1px solid #203451;
+
+    border-radius: 10px;
+}
+
+
+.summary-card span {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    color: #7185a3;
+}
+
+
+.summary-card b {
+
+    display: block;
+
+    margin-top: 7px;
+
+    font-size: 15px;
+
+    color: #f8fafc;
+}
+
+
+.summary-card .positive {
+
+    color: #4ade80;
+}
+
+
+/* ============================================================
+   PLOTLY CONTAINER
+============================================================ */
+
+.stPlotlyChart {
+
+    margin-top: -8px;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media screen and (max-width: 1000px) {
+
+    .sales-kpi-card {
+
+        margin-bottom: 10px;
+    }
+
+    .summary-card {
+
+        margin-bottom: 10px;
+    }
+}
+
+/* ============================================================
+   CHART CONTAINERS
+============================================================ */
+
+.stPlotlyChart {
+    border: 1px solid #203451;
+    border-radius: 12px;
+    padding: 10px;
+    background: #0d1a2d;
+    box-sizing: border-box;
+    margin-top: -8px;
+}
+
+
+/* ============================================================
+   DASHBOARD / CHART CARDS
+============================================================ */
+
+.dashboard-card {
+    background: #0d1a2d;
+    border: 1px solid #203451;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.dashboard-card:hover {
+    border-color: #31527b;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.stPlotlyChart {
+    border: 1px solid #203451;
+    border-radius: 12px;
+    padding: 8px;
+    margin-top: -8px;
+    box-sizing: border-box;
+}
+
+
+
+/* ============================================================
+   SALES ANALYTICS ANIMATIONS
+============================================================ */
+
+/* ------------------------------------------------------------
+   PAGE LOAD ANIMATION
+------------------------------------------------------------ */
+
+.sales-kpi-card,
+.dashboard-card,
+.ai-sales-card,
+.summary-card {
+    animation: fadeSlideUp 0.7s ease-out both;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ------------------------------------------------------------
+   KPI CARDS - STAGGER ANIMATION
+------------------------------------------------------------ */
+
+.sales-kpi-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.sales-kpi-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.sales-kpi-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.sales-kpi-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+
+/* ------------------------------------------------------------
+   KPI HOVER ANIMATION
+------------------------------------------------------------ */
+
+.sales-kpi-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.sales-kpi-card:hover {
+    transform: translateY(-6px) scale(1.015);
+
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 12px 30px rgba(37, 99, 235, 0.18);
+}
+
+
+/* ------------------------------------------------------------
+   KPI ICON ANIMATION
+------------------------------------------------------------ */
+
+.sales-kpi-icon {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.sales-kpi-card:hover .sales-kpi-icon {
+    transform: rotate(8deg) scale(1.1);
+
+    box-shadow:
+        0 0 18px rgba(59, 130, 246, 0.35);
+}
+
+
+/* ------------------------------------------------------------
+   CHART CARD ANIMATION
+------------------------------------------------------------ */
+
+.dashboard-card {
+    position: relative;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #31527b;
+
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.22);
+}
+
+
+/* ------------------------------------------------------------
+   ANIMATED CHART BORDER
+------------------------------------------------------------ */
+
+.stPlotlyChart {
+    border: 1px solid #203451;
+    border-radius: 12px;
+
+    padding: 8px;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.stPlotlyChart:hover {
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 0 20px rgba(59, 130, 246, 0.10);
+}
+
+
+/* ------------------------------------------------------------
+   AI SALES CARD
+------------------------------------------------------------ */
+
+.ai-sales-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.ai-sales-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #8b5cf6;
+
+    box-shadow:
+        0 12px 35px rgba(139, 92, 246, 0.16);
+}
+
+
+/* ------------------------------------------------------------
+   AI LABEL GLOW
+------------------------------------------------------------ */
+
+.ai-sales-label {
+    animation: aiPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes aiPulse {
+    0% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.65;
+    }
+}
+
+
+/* ------------------------------------------------------------
+   AI CONFIDENCE BAR
+------------------------------------------------------------ */
+
+.confidence-progress {
+    transform-origin: left;
+
+    animation: confidenceLoad 1.5s ease-out forwards;
+}
+
+@keyframes confidenceLoad {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 91%;
+    }
+}
+
+
+/* ------------------------------------------------------------
+   CONFIDENCE GLOW
+------------------------------------------------------------ */
+
+.confidence-progress {
+    box-shadow:
+        0 0 10px rgba(139, 92, 246, 0.45);
+}
+
+
+/* ------------------------------------------------------------
+   AI FACTORS
+------------------------------------------------------------ */
+
+.ai-factor {
+    transition:
+        padding-left 0.25s ease,
+        background 0.25s ease;
+}
+
+.ai-factor:hover {
+    padding-left: 7px;
+
+    background:
+        rgba(59, 130, 246, 0.04);
+}
+
+
+/* ------------------------------------------------------------
+   SUMMARY CARDS
+------------------------------------------------------------ */
+
+.summary-card {
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #31527b;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.20);
+}
+
+
+/* ------------------------------------------------------------
+   SUMMARY VALUE
+------------------------------------------------------------ */
+
+.summary-card b {
+    transition:
+        transform 0.25s ease,
+        color 0.25s ease;
+}
+
+.summary-card:hover b {
+    transform: translateX(4px);
+}
+
+
+/* ------------------------------------------------------------
+   POSITIVE VALUE GLOW
+------------------------------------------------------------ */
+
+.summary-card .positive {
+    animation: positiveGlow 2s ease-in-out infinite;
+}
+
+@keyframes positiveGlow {
+    0% {
+        text-shadow: 0 0 0 rgba(74, 222, 128, 0);
+    }
+
+    50% {
+        text-shadow: 0 0 10px rgba(74, 222, 128, 0.35);
+    }
+
+    100% {
+        text-shadow: 0 0 0 rgba(74, 222, 128, 0);
+    }
+}
+
+
+/* ------------------------------------------------------------
+   CHART FADE-IN
+------------------------------------------------------------ */
+
+.stPlotlyChart {
+    animation: chartAppear 0.9s ease-out both;
+}
+
+@keyframes chartAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ------------------------------------------------------------
+   LIVE BADGE
+------------------------------------------------------------ */
+
+.card-badge {
+    animation: livePulse 1.8s ease-in-out infinite;
+}
+@keyframes livePulse {
+    0% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.65;
+    }
+}
+
+
+/* ------------------------------------------------------------
+   REDUCE ANIMATION FOR ACCESSIBILITY
+------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+    .page-header {
+        padding: 4px 0px 18px 0px;
+    }
+    .page-label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        color: #8da2b7;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+    }
+    .page-title {
+        font-size: 30px;
+        font-weight: 750;
+        color: #f8fafc;
+        margin-bottom: 4px;
+    }
+    
+    .page-title span {
+          background: linear-gradient(90deg, #20A4F3, #4F46E5, #7C3AED);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    }
+    .page-subtitle {
+        font-size: 14px;
+        color: #94a3b8;
+    }
+    .header-status {
+        font-size: 10px;
+        color: #8da2b7;
+        margin-top: 4px;
+    }
+    .header-status .online-dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #4ade80;
+        margin-right: 4px;
+    }
+    .page-footer {
+        padding: 10px 0px 18px 0px;
+        font-size: 10px;
+        color: #8da2b7;
+        margin-top: 35px;
+    }

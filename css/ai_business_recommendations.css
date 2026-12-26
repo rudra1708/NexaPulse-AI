@@ -1,0 +1,329 @@
+
+    .stApp {
+        background:
+            radial-gradient(
+                circle at 15% 10%,
+                rgba(0,190,200,0.08),
+                transparent 28%
+            ),
+            radial-gradient(
+                circle at 90% 15%,
+                rgba(30,100,255,0.07),
+                transparent 30%
+            ),
+            #080b12;
+
+        color: #f5f7fa;
+    }
+
+
+    [data-testid="stSidebar"] {
+        background: #0b1018;
+        border-right: 1px solid rgba(255,255,255,0.07);
+    }
+
+
+    .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 4px 15px 4px;
+    }
+
+
+    .sidebar-logo {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background:
+            linear-gradient(
+                135deg,
+                #12aeb5,
+                #1769d1
+            );
+
+        font-size: 22px;
+        font-weight: 800;
+        color: white;
+    }
+
+
+    .sidebar-brand-name {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        color: white;
+    }
+
+
+    .sidebar-brand-name span {
+        color: #21c7c7;
+    }
+
+
+    .sidebar-brand-subtitle {
+        font-size: 9px;
+        color: #778294;
+        letter-spacing: 1.2px;
+        margin-top: 2px;
+    }
+
+
+    .sidebar-section-title {
+        color: #667085;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        margin-bottom: 10px;
+    }
+
+
+    [data-testid="stSidebar"] .stButton > button {
+        background: transparent;
+        border: 1px solid transparent;
+
+        color: #aeb8c6;
+
+        text-align: left;
+
+        font-size: 13px;
+        font-weight: 600;
+
+        border-radius: 9px;
+
+        min-height: 40px;
+
+        margin-bottom: 3px;
+    }
+    /* ======================================================
+       HEADER
+       ====================================================== */
+
+    .page-header {
+        padding: 4px 0px 18px 0px;
+    }
+
+    .page-title {
+        font-size: 30px;
+        font-weight: 750;
+        color: #f8fafc;
+        margin-bottom: 4px;
+    }
+    .page-title span {
+          background: linear-gradient(90deg, #20A4F3, #4F46E5, #7C3AED);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    }
+
+    .page-subtitle {
+        font-size: 14px;
+        color: #94a3b8;
+    }
+
+
+    /* ======================================================
+       BORDERED CARD
+       ====================================================== */
+
+    .card {
+        background: #0b1828;
+        border: 1px solid #20384e;
+        border-radius: 14px;
+        padding: 20px;
+        margin-bottom: 18px;
+    }
+    .card:hover {
+        border-color: var(--border-accent);
+        box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15);
+        transform: translateY(-2px);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+    }
+    .card-title {
+        color: #f8fafc;
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .card-subtitle {
+        color: #8495a7;
+        font-size: 12px;
+        margin-bottom: 14px;
+    }
+
+
+    /* ======================================================
+       KPI
+       ====================================================== */
+
+    .kpi-card {
+        background: #0b1828;
+        border: 1px solid #20384e;
+        border-radius: 14px;
+        padding: 20px;
+        margin-bottom: 18px;
+    }
+    .kpi-label {
+        color: #8da2b7;
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .kpi-value {
+        color: #f8fafc;
+        font-size: 27px;
+        font-weight: 750;
+    }
+    .kpi-value:hover{
+        color: linear-gradient(90deg, #20A4F3, #4F46E5, #7C3AED);;
+        cursor: pointer;
+    }
+    .kpi-description {
+        color: #64748b;
+        font-size: 11px;
+        margin-top: 5px;
+    }
+    .kpi-card:hover{
+        background: #0d1c2d;
+        border: 1px solid #20384e;
+        border-color: var(--primary);
+        border-left: 4px solid #22d3ee;
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 13px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+    }
+    
+    /* ======================================================
+       RECOMMENDATION CARD
+       ====================================================== */
+
+    .recommendation-card {
+        background: #0d1c2d;
+        border: 1px solid #20384e;
+        border-left: 4px solid #22d3ee;
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 13px;
+    }
+    .recommendation-card:hover {
+        border-color: var(--primary);
+        box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15);
+        transform: translateY(-2px);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+    }
+    .recommendation-title {
+        color: #f8fafc;
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 7px;
+    }
+
+    .recommendation-text {
+        color: #cbd5e1;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+
+    .recommendation-action {
+        color: #7dd3fc;
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+
+    /* ======================================================
+       PRIORITY
+       ====================================================== */
+
+    .priority-high {
+        display: inline-block;
+        background: #3a171c;
+        color: #fca5a5;
+        border: 1px solid #7f1d1d;
+        border-radius: 20px;
+        padding: 4px 10px;
+        font-size: 10px;
+        font-weight: 700;
+    }
+
+    .priority-medium {
+        display: inline-block;
+        background: #332610;
+        color: #fcd34d;
+        border: 1px solid #795b18;
+        border-radius: 20px;
+        padding: 4px 10px;
+        font-size: 10px;
+        font-weight: 700;
+    }
+
+    .priority-low {
+        display: inline-block;
+        background: #0b2a25;
+        color: #5eead4;
+        border: 1px solid #155e56;
+        border-radius: 20px;
+        padding: 4px 10px;
+        font-size: 10px;
+        font-weight: 700;
+    }
+
+
+    /* ======================================================
+       STATUS
+       ====================================================== */
+
+    .status-online {
+        display: inline-block;
+        background: #0b2a25;
+        color: #5eead4;
+        border: 1px solid #155e56;
+        border-radius: 20px;
+        padding: 5px 12px;
+        font-size: 11px;
+    }
+
+
+    /* ======================================================
+       BUTTON
+       ====================================================== */
+
+    .stButton > button {
+        border-radius: 9px;
+        border: 1px solid #29445c;
+        background: #0d2033;
+        color: #e2e8f0;
+    }
+
+    .stButton > button:hover {
+        border-color: #22d3ee;
+        color: #ffffff;
+    }
+
+
+    /* ======================================================
+       FOOTER
+       ====================================================== */
+
+    .footer {
+        border-top: 1px solid #1e3348;
+        margin-top: 35px;
+        padding-top: 15px;
+        text-align: center;
+        color: #526579;
+        font-size: 11px;
+    }
+
+    

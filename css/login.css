@@ -1,0 +1,1066 @@
+/* ============================================================
+   NEXAPULSE AI
+   COMPLETE DYNAMIC THEME CSS (DARK & LIGHT THEME OVERRIDES)
+   ============================================================ */
+
+
+/* ============================================================
+   1. GLOBAL DARK THEME VARIABLES (DEFAULT)
+   ============================================================ */
+
+:root {
+    --bg-main: #07111f;
+    --bg-secondary: #0b1628;
+    --bg-card: rgba(16, 26, 46, 0.75);
+    --bg-card-hover: rgba(22, 36, 64, 0.85);
+    --bg-input: #111d30;
+
+    --text-main: #ffffff;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    --border: rgba(255, 255, 255, 0.10);
+    --border-accent: rgba(37, 99, 235, 0.35);
+
+    --primary: #2563eb;
+    --primary-glow: rgba(37, 99, 235, 0.4);
+    --secondary: #7c3aed;
+    --accent-cyan: #38bdf8;
+
+    --sidebar: #071322;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+
+    --shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+
+/* ============================================================
+   2. GLOBAL PAGE & TYPOGRAPHY
+   ============================================================ */
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: 100vh !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    overflow-x: hidden !important;
+}
+
+.stApp {
+        background:
+            radial-gradient(
+                circle at 15% 10%,
+                rgba(0,190,200,0.08),
+                transparent 28%
+            ),
+            radial-gradient(
+                circle at 90% 15%,
+                rgba(30,100,255,0.07),
+                transparent 30%
+            ),
+            #080b12;
+
+        color: #f5f7fa;
+    }
+
+
+    [data-testid="stSidebar"] {
+        background: #0b1018;
+        border-right: 1px solid rgba(255,255,255,0.07);
+    }
+
+
+    .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 4px 15px 4px;
+    }
+
+
+    .sidebar-logo {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background:
+            linear-gradient(
+                135deg,
+                #12aeb5,
+                #1769d1
+            );
+
+        font-size: 22px;
+        font-weight: 800;
+        color: white;
+    }
+
+
+    .sidebar-brand-name {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        color: white;
+    }
+
+
+    .sidebar-brand-name span {
+        color: #21c7c7;
+    }
+
+
+    .sidebar-brand-subtitle {
+        font-size: 9px;
+        color: #778294;
+        letter-spacing: 1.2px;
+        margin-top: 2px;
+    }
+
+
+    .sidebar-section-title {
+        color: #667085;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        margin-bottom: 10px;
+    }
+
+
+    [data-testid="stSidebar"] .stButton > button {
+        background: transparent;
+        border: 1px solid transparent;
+
+        color: #aeb8c6;
+
+        text-align: left;
+
+        font-size: 13px;
+        font-weight: 600;
+
+        border-radius: 9px;
+
+        min-height: 40px;
+
+        margin-bottom: 3px;
+    }
+
+
+    [data-testid="stSidebar"] .stButton > button:hover {
+        background: rgba(33,199,199,0.08);
+        border-color: rgba(33,199,199,0.20);
+        color: white;
+    }
+
+
+h1, .stMarkdown h1 {
+    text-align: left !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+}
+
+
+/* ============================================================
+   3. STREAMLIT MAIN CONTAINER (ALIGNED TO LEFT)
+   ============================================================ */
+
+.block-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding-top: 90px !important;
+    padding-bottom: 50px !important;
+    padding-left: 1.25rem !important;
+    padding-right: 2rem !important;
+    margin: 0 !important;
+}
+
+
+/* ============================================================
+   4. GLASSMORPHIC CARDS & CONTAINERS
+   ============================================================ */
+
+.glass-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: var(--glass-shadow);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+    border-color: var(--border-accent);
+    box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15);
+    transform: translateY(-2px);
+}
+
+.kpi-card {
+    background: linear-gradient(135deg, rgba(16, 26, 46, 0.9) 0%, rgba(11, 22, 40, 0.9) 100%);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 14px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-cyan);
+}
+
+
+/* ============================================================
+   5. STREAMLIT SIDEBAR TOGGLE (ONE-CLICK EXPAND/COLLAPSE)
+   ============================================================ */
+
+[data-testid="collapsedControl"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapseButton"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: fixed !important;
+    top: 11px !important;
+    left: 14px !important;
+    z-index: 9999999 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+[data-testid="collapsedControl"] button,
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stSidebarCollapseButton"] button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    min-height: 42px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 10px !important;
+    border: 1px solid var(--border) !important;
+    background: rgba(7, 17, 31, 0.85) !important;
+    color: #ffffff !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25) !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+[data-testid="collapsedControl"] button:hover,
+[data-testid="stSidebarCollapsedControl"] button:hover,
+[data-testid="stSidebarCollapseButton"] button:hover {
+    background: rgba(37, 99, 235, 0.25) !important;
+    border-color: rgba(56, 189, 248, 0.5) !important;
+    color: #ffffff !important;
+    transform: scale(1.05) !important;
+}
+
+
+/* ============================================================
+   6. BADGES & STATUS INDICATORS
+   ============================================================ */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.badge-success {
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.badge-warning {
+    background: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-danger {
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.badge-info {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 12px #22c55e;
+    display: inline-block;
+    margin-right: 8px;
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+
+/* ============================================================
+   7. STREAMLIT NATIVE COMPONENT OVERRIDES
+   ============================================================ */
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: rgba(16, 26, 46, 0.6) !important;
+    border: 1px solid var(--border) !important;
+    padding: 16px 20px !important;
+    border-radius: 14px !important;
+    backdrop-filter: blur(10px) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #94a3b8 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: rgba(11, 22, 40, 0.6);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 8px 20px;
+    color: #94a3b8;
+    font-weight: 600;
+    border: none !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #2563eb, #7c3aed) !important;
+    color: #ffffff !important;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background: rgba(16, 26, 46, 0.7) !important;
+    border-radius: 10px !important;
+    border: 1px solid var(--border) !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+
+/* ============================================================
+   8. SIDEBAR STYLING
+   ============================================================ */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #081426 0%, #071322 100%) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+    min-width: 270px !important;
+    max-width: 290px !important;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 8px 22px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 20px;
+}
+
+.sidebar-logo {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white !important;
+    font-size: 22px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3);
+}
+
+.sidebar-brand-name {
+    font-size: 17px;
+    font-weight: 800;
+    color: #ffffff !important;
+}
+
+.sidebar-brand-name span {
+    color: #38bdf8 !important;
+}
+
+.sidebar-brand-subtitle {
+    margin-top: 3px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #64748b !important;
+    font-weight: 700;
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100% !important;
+    min-height: 42px !important;
+    padding: 8px 14px !important;
+    border: none !important;
+    border-radius: 10px !important;
+    background: transparent !important;
+    color: #cbd5e1 !important;
+    text-align: left !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background: rgba(37, 99, 235, 0.16) !important;
+    color: #ffffff !important;
+    transform: translateX(4px) !important;
+}
+
+
+/* ============================================================
+   9. TOP FIXED HEADER
+   ============================================================ */
+
+.top-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100vw;
+    height: 64px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 65px;
+    background: rgba(7, 17, 31, 0.92);
+    border-bottom: 1px solid var(--border);
+    z-index: 500;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.top-header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    pointer-events: auto !important;
+}
+
+.top-header-left .menu-icon {
+    cursor: pointer !important;
+    user-select: none !important;
+    padding: 6px 10px !important;
+    border-radius: 8px !important;
+    font-size: 20px !important;
+    transition: background 0.2s ease, transform 0.2s ease !important;
+    pointer-events: auto !important;
+}
+
+.top-header-left .menu-icon:hover {
+    background: rgba(37, 99, 235, 0.2) !important;
+    transform: scale(1.1) !important;
+}
+
+.top-brand {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--text-main);
+    text-align: left !important;
+}
+
+.top-brand span {
+    color: #38bdf8;
+}
+
+
+/* ============================================================
+   10. MAIN HEADING & HERO BRAND (LEFT ALIGNED)
+   ============================================================ */
+
+.left-content {
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    text-align: left !important;
+}
+
+.hero-brand {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    line-height: 1.1;
+    text-align: left !important;
+    margin-right: 90px !important;
+    padding-right: 20px !important;
+}
+
+.hero-brand span {
+    background: linear-gradient(90deg, #38bdf8, #2563eb, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+    justify-content: flex-start !important;
+}
+
+.feature {
+    padding: 10px 18px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.feature:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-cyan);
+    background: rgba(56, 189, 248, 0.08);
+}
+
+.login-card {
+    padding: 38px;
+    border-radius: 24px;
+    background: rgba(16, 26, 46, 0.85);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(20px);
+    height: 210px;
+}
+/* Login Icon Badge */
+.login-icon {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    color: #ffffff !important;
+    font-size: 28px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4), 0 0 15px rgba(124, 58, 237, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.login-icon:hover {
+    transform: scale(1.08) rotate(6deg);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.5), 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+/* Light Theme Variant */
+:has(.light-theme) .login-icon {
+    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3) !important;
+}
+.login-title {
+    margin-top: 24px;
+    font-size: 32px;
+    font-weight: 800;
+    
+    color: var(--text-main);
+    text-align: left !important;
+}
+
+.login-subtitle {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--text-muted);
+    text-align: left !important;
+    
+}
+.login-subtitle-2 {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--text-muted);
+    text-align: left !important;
+    
+}
+.forgot-password {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: center !important;
+    margin-top: 6px;
+}
+
+.create-account {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: center !important;
+    margin-top: 6px;
+}
+
+.stTextInput input {
+    height: 48px !important;
+    background: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+}
+
+.stTextInput input:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25) !important;
+}
+
+.stButton > button {
+    width: 100% !important;
+    min-height: 48px !important;
+    border: none !important;
+    border-radius: 12px !important;
+    background: linear-gradient(90deg, #2563eb, #7c3aed) !important;
+    color: #ffffff !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.25) !important;
+    transition: all 0.2s ease !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.35) !important;
+}
+.divider {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 14px !important;
+    margin: 24px 0 18px 0 !important;
+    color: #64748b !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    width: 100% !important;
+}
+.divider span {
+    text-align: center !important;
+    white-space: nowrap !important;
+}
+
+
+
+/* ============================================================
+   11. PREMIUM LIGHT THEME - COMPLETE OVERRIDES
+   ============================================================ */
+
+/* Target when light theme state is active */
+:root:has(.light-theme),
+html:has(.light-theme),
+body:has(.light-theme),
+.stApp:has(.light-theme),
+[data-testid="stAppViewContainer"]:has(.light-theme) {
+
+    --bg-main: #f8fafc;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f1f5f9;
+    --bg-input: #f8fafc;
+
+    --text-main: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+
+    --border: #e2e8f0;
+    --border-accent: #2563eb;
+
+    --sidebar: #ffffff;
+    --shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.08), 0 0 1px rgba(15, 23, 42, 0.1);
+    --glass-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+/* Native Header Transparency in Light Mode */
+:has(.light-theme) header[data-testid="stHeader"],
+:has(.light-theme) [data-testid="stHeader"] {
+    background: transparent !important;
+    color: #0f172a !important;
+}
+
+:has(.light-theme) [data-testid="stHeader"] * {
+    color: #0f172a !important;
+}
+
+/* App Background in Light Mode */
+:has(.light-theme) .stApp,
+.stApp:has(.light-theme) {
+    background:
+        radial-gradient(circle at 10% 15%, rgba(37, 99, 235, 0.05), transparent 45%),
+        radial-gradient(circle at 90% 85%, rgba(124, 58, 237, 0.04), transparent 45%),
+        linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%) !important;
+    color: #0f172a !important;
+}
+
+/* Typography Overrides */
+:has(.light-theme) h1,
+:has(.light-theme) h2,
+:has(.light-theme) h3,
+:has(.light-theme) h4,
+:has(.light-theme) h5,
+:has(.light-theme) h6,
+:has(.light-theme) strong,
+:has(.light-theme) b {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) p,
+:has(.light-theme) span,
+:has(.light-theme) li,
+:has(.light-theme) label {
+    color: #334155;
+}
+
+/* Top Header Light Theme */
+:has(.light-theme) .top-header {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03) !important;
+}
+
+:has(.light-theme) .top-brand {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) .secure-badge {
+   background: rgba(34, 197, 94, 0.12) !important;
+    border-color: rgba(34, 197, 94, 0.35) !important;
+    color: #16a34a !important;
+}
+
+/* Sidebar Light Theme */
+:has(.light-theme) section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
+    border-right: 1px solid #e2e8f0 !important;
+}
+
+:has(.light-theme) section[data-testid="stSidebar"] * {
+    color: #1e293b !important;
+}
+
+:has(.light-theme) .sidebar-brand-name {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) .sidebar-brand-name span {
+    color: #2563eb !important;
+}
+
+:has(.light-theme) .sidebar-brand-subtitle,
+:has(.light-theme) .sidebar-section-title {
+    color: #64748b !important;
+}
+
+:has(.light-theme) section[data-testid="stSidebar"] .stButton > button {
+    color: #1e293b !important;
+    background: transparent !important;
+    font-weight: 600 !important;
+}
+:has(.light-theme) section[data-testid="stSidebar"] .stButton > button * {
+    color: #1e293b !important;
+}
+:has(.light-theme) section[data-testid="stSidebar"] .stButton > button:hover {
+    background: #f1f5f9 !important;
+    color: #2563eb !important;
+}
+:has(.light-theme) section[data-testid="stSidebar"] .stButton > button:hover * {
+    color: #2563eb !important;
+}
+
+:has(.light-theme) section[data-testid="stSidebar"] hr {
+    border-color: #e2e8f0 !important;
+}
+
+:has(.light-theme) .version {
+    color: #94a3b8 !important;
+}
+
+/* Cards & Metrics in Light Theme */
+:has(.light-theme) .glass-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04) !important;
+    color: #0f172a !important;
+}
+
+:has(.light-theme) .glass-card p {
+    color: #475569 !important;
+}
+
+:has(.light-theme) .kpi-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-left: 4px solid #2563eb !important;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04) !important;
+}
+
+:has(.light-theme) [data-testid="stMetric"] {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04) !important;
+}
+
+:has(.light-theme) [data-testid="stMetricValue"] {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) [data-testid="stMetricLabel"] {
+    color: #475569 !important;
+}
+
+/* Form Inputs & Selectboxes Light Theme */
+:has(.light-theme) .stTextInput label,
+:has(.light-theme) .stSelectbox label,
+:has(.light-theme) .stNumberInput label,
+:has(.light-theme) .stTextArea label,
+:has(.light-theme) .stCheckbox label {
+    color: #1e293b !important;
+    font-weight: 600 !important;
+}
+
+:has(.light-theme) .stTextInput input,
+:has(.light-theme) .stNumberInput input,
+:has(.light-theme) .stTextArea textarea,
+:has(.light-theme) div[data-baseweb="select"] {
+    background: #f8fafc !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+}
+
+:has(.light-theme) .stTextInput input:focus {
+    background: #ffffff !important;
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important;
+}
+
+:has(.light-theme) .stTextInput input::placeholder {
+    color: #94a3b8 !important;
+}
+
+/* Buttons Light Theme */
+:has(.light-theme) .stButton > button {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25) !important;
+    transition: all 0.2s ease !important;
+}
+
+:has(.light-theme) .stButton > button * {
+    color: #ffffff !important;
+}
+
+:has(.light-theme) .stButton > button:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.35) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Login Page Elements Light Theme */
+:has(.light-theme) .hero-brand {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) .feature {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #334155 !important;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03) !important;
+    font-weight: 500 !important;
+}
+
+:has(.light-theme) .feature:hover {
+    border-color: #2563eb !important;
+    color: #1d4ed8 !important;
+    background: #eff6ff !important;
+}
+
+:has(.light-theme) .login-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.08), 0 0 1px rgba(15, 23, 42, 0.1) !important;
+    border-radius: 22px !important;
+}
+
+:has(.light-theme) .login-title {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) .login-subtitle,
+:has(.light-theme) .forgot-password,
+:has(.light-theme) .create-account {
+    color: #64748b !important;
+}
+
+:has(.light-theme) .divider {
+    color: #94a3b8 !important;
+}
+
+:has(.light-theme) .divider::before,
+:has(.light-theme) .divider::after {
+    background: #e2e8f0 !important;
+}
+
+/* Dataframe & Tables Light Theme */
+:has(.light-theme) [data-testid="stDataFrame"] {
+    border: 1px solid #e2e8f0 !important;
+    background: #ffffff !important;
+}
+
+:has(.light-theme) table {
+    color: #0f172a !important;
+}
+
+:has(.light-theme) th {
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+}
+
+:has(.light-theme) td {
+    border-bottom: 1px solid #f1f5f9 !important;
+    color: #334155 !important;
+}
+
+/* Tabs & Expanders Light Theme */
+:has(.light-theme) .stTabs [data-baseweb="tab-list"] {
+    background: #f1f5f9 !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+:has(.light-theme) .stTabs [data-baseweb="tab"] {
+    color: #64748b !important;
+}
+
+:has(.light-theme) .stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    color: #ffffff !important;
+}
+
+:has(.light-theme) .streamlit-expanderHeader {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+}
+
+/* Badges Light Theme */
+:has(.light-theme) .badge-success {
+    background: rgba(34, 197, 94, 0.12) !important;
+    color: #15803d !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+:has(.light-theme) .badge-warning {
+    background: rgba(245, 158, 11, 0.12) !important;
+    color: #b45309 !important;
+    border: 1px solid rgba(245, 158, 11, 0.3) !important;
+}
+
+:has(.light-theme) .badge-danger {
+    background: rgba(239, 68, 68, 0.12) !important;
+    color: #b91c1c !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+:has(.light-theme) .badge-info {
+    background: rgba(37, 99, 235, 0.12) !important;
+    color: #1d4ed8 !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+}
+:has(.light-theme) .stButton > button[key="google_login"],
+:has(.light-theme) .stButton > button[key="linkedin_login"],
+:has(.light-theme) .stButton > button[key="facebook_login"] {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Chat Messages Light Theme */
+:has(.light-theme) [data-testid="stChatMessage"] {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+}
+
+/* Sidebar Toggle Controls Light Theme */
+:has(.light-theme) [data-testid="collapsedControl"] button,
+:has(.light-theme) [data-testid="stSidebarCollapsedControl"] button,
+:has(.light-theme) [data-testid="stSidebarCollapseButton"] button {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+:has(.light-theme) [data-testid="collapsedControl"] button:hover,
+:has(.light-theme) [data-testid="stSidebarCollapsedControl"] button:hover,
+:has(.light-theme) [data-testid="stSidebarCollapseButton"] button:hover {
+    background: #f1f5f9 !important;
+}

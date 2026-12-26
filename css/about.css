@@ -1,0 +1,94 @@
+/* ============================================================
+   ABOUT NEXAPULSE AI
+   ============================================================ */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 50% 10%,
+            rgba(37,99,235,0.15),
+            transparent 35%
+        ),
+        #060E1B;
+    color: #F8FAFC;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding: 3rem;
+}
+
+/* Hero */
+
+.about-hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about-brand {
+    font-size: 52px;
+    font-weight: 850;
+    letter-spacing: -2px;
+}
+
+.about-brand span {
+    color: #4F8CFF;
+}
+
+.about-tagline {
+    margin-top: 12px;
+    color: #CBD5E1;
+    font-size: 20px;
+}
+
+.about-description {
+    max-width: 750px;
+    margin: 20px auto;
+    color: #94A3B8;
+    line-height: 1.8;
+}
+
+/* Technology Cards */
+
+.tech-card {
+    padding: 20px;
+    text-align: center;
+    border-radius: 16px;
+    background: #0D1B2D;
+    border: 1px solid #223850;
+}
+
+.tech-name {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.tech-description {
+    color: #94A3B8;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Team */
+
+.team-card {
+    padding: 22px;
+    border-radius: 16px;
+    background: #0C192A;
+    border: 1px solid #213950;
+}
+
+.team-name {
+    font-weight: 750;
+    font-size: 16px;
+}
+
+.team-role {
+    color: #60A5FA;
+    font-size: 12px;
+}
+
+.team-description {
+    color: #94A3B8;
+    font-size: 12px;
+}

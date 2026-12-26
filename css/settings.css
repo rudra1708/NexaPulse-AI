@@ -1,0 +1,73 @@
+/* ============================================================
+   SETTINGS
+   ============================================================ */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(37,99,235,0.10),
+            transparent 30%
+        ),
+        #07111F;
+    color: #F8FAFC;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding: 2rem 3rem;
+}
+
+h1 {
+    font-size: 32px !important;
+    font-weight: 800 !important;
+}
+
+/* Settings Sections */
+
+.settings-section {
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    background: #0D1B2D;
+    border: 1px solid #223850;
+}
+
+.settings-title {
+    font-size: 18px;
+    font-weight: 750;
+    margin-bottom: 5px;
+}
+
+.settings-description {
+    color: #94A3B8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Toggle */
+
+.stToggle label {
+    color: #CBD5E1 !important;
+}
+
+/* Buttons */
+
+.stButton > button {
+    border-radius: 10px !important;
+    background: #102239 !important;
+    border: 1px solid #29445F !important;
+    color: #E2E8F0 !important;
+}
+
+.stButton > button:hover {
+    border-color: #4F8CFF !important;
+}
+
+/* Logout */
+
+.logout-button button {
+    background: #3B1720 !important;
+    border-color: #7F2637 !important;
+    color: #FCA5A5 !important;
+}

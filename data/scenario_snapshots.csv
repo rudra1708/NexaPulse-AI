@@ -1,0 +1,2 @@
+scenario_name,contract,support,marketing,charge,discount,simulated_rate,simulated_churned,revenue,risk
+Retention Improvement Scenario,Month-to-month,Standard,Medium,64.76,10,23.236851682521653,1637,350092.56000000006,Low
